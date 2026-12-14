@@ -24,3 +24,6 @@ This project is part of the CMPE314 Software Engineering course. It focuses on s
 - Practice project planning using a Gantt chart.
 - Organize tasks, durations, and dependencies.
 - Demonstrate software project management skills.
+- ## Project Gantt Chart
+  
+![CMPE314 Lab 1 Gantt Chart](gantt-chart.png)
